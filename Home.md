@@ -1,1 +1,1 @@
-- [Development](Developement notes)
+- [Development notes](https://github.com/evoling/barnnamn/wiki/Development-notes)
